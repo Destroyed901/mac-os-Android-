@@ -1,0 +1,2 @@
+-keep class com.sequoia.desktop.** { *; }
+-dontwarn java.awt.**
